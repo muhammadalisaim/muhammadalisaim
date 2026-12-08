@@ -253,9 +253,9 @@ I architect **multi-agent LangGraph AI SOC pipelines**, **EAR eye-liveness anti-
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### 📜 Official Certifications, Honors & Verified Vault (18 Credentials)
+### 📜 Official Certifications, Honors & Verified Vault (19 Credentials)
 
-> 🔍 **Inspect all 18 full-resolution certificates in the interactive Holographic Vault:** [**muhammadalisaim.github.io/portfolio-v2/#credentials ↗**](https://muhammadalisaim.github.io/portfolio-v2/#credentials)
+> 🔍 **Inspect all 19 full-resolution certificates in the interactive Holographic Vault:** [**muhammadalisaim.github.io/portfolio-v2/#credentials ↗**](https://muhammadalisaim.github.io/portfolio-v2/#credentials)
 
 | Category | Official Credential / Honor | Issuer | Verification / Credential ID |
 | :--- | :--- | :--- | :--- |
@@ -269,6 +269,7 @@ I architect **multi-agent LangGraph AI SOC pipelines**, **EAR eye-liveness anti-
 | 🔑 **AD CTF** | **Hackerverse CTF: Domain Dominance – Own the Directory** | EC-Council | `Cert #3962 · 1 CPE Credit` |
 | 🌐 **Global CTF** | **TUCTF 2026 — 146th University Bracket / 262nd Overall** | TUCTF · Team Dark_Packet | `Issued 07 Dec 2026` |
 | 🕸️ **Web CTF** | **HackTheWeb CTF 2026 — Web Security Capture The Flag** | Peshawar Pentesters | [Verify `HTW26-QZ6M-9ABC` ↗](https://peshawarpentesters.org/verify) |
+| 🚩 **Jeopardy CTF** | **N0V4CTF 2026 — Official Jeopardy CTF Participant** | NovaRun Organizing Committee | `Issued 29 Nov 2026` |
 | 🇩🇪 **Global CTF** | **PINK+ CTF 2026 Official Participant (72-Hour Ops)** | PINK+ CTF Germany | [Team I CAN ↗](https://pink.bayern/pinkplusctf26) |
 | 🇮🇳 **Global CTF** | **INIT CTF 2026 Capture The Flag** | Hackers In India (HII) | [Verify `HII-INIT26-PART-0368` ↗](https://hackersinindia.com/verify?id=HII-INIT26-PART-0368) |
 | 🇵🇰 **Hackathon** | **5th Digital Pakistan Cybersecurity Hackathon** | MoITT · Ignite & Trillium | `Bahawalpur Regional` |
