@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 206" width="100%" height="100%">
+  <defs>
+    <linearGradient id="socBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060a15"/>
+      <stop offset="100%" stop-color="#0b1326"/>
+    </linearGradient>
+    <linearGradient id="flowLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
+    .packet-flow { stroke-dasharray: 42 180; animation: stream 2.2s linear infinite; }
+    .stage-1 { animation: glowStage 6.4s infinite 0s; }
+    .stage-2 { animation: glowStage 6.4s infinite 1.6s; }
+    .stage-3 { animation: glowStage 6.4s infinite 3.2s; }
+    .stage-4 { animation: glowStage 6.4s infinite 4.8s; }
+    @keyframes stream { from { stroke-dashoffset: 222; } to { stroke-dashoffset: 0; } }
+    @keyframes glowStage {
+      0%, 28%, 100% { stroke-opacity: 0.25; }
+      12% { stroke-opacity: 1; }
+    }
+  </style>
+
+  <rect x="2" y="2" width="996" height="202" rx="16" fill="url(#socBg)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Header Bar -->
+  <text x="28" y="32" fill="#fb7185" font-size="11" font-weight="700" class="mono" letter-spacing="0.07em">FLAGSHIP ARCHITECTURE // SENTINELMESH 4-AGENT AUTONOMOUS AI SOC (LANGGRAPH + NEO4J)</text>
+  <circle cx="806" cy="28" r="4" fill="#10b981"/>
+  <text x="817" y="32" fill="#34d399" font-size="10.5" font-weight="700" class="mono">MTTR: 0.93s LIVE</text>
+
+  <!-- Animated Packet Bus -->
+  <line x1="60" y1="114" x2="940" y2="114" stroke="#1e293b" stroke-width="3"/>
+  <line class="packet-flow" x1="60" y1="114" x2="940" y2="114" stroke="url(#flowLine)" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Agent 01 -->
+  <g transform="translate(26, 52)">
+    <rect class="stage-1" x="0" y="0" width="222" height="128" rx="12" fill="#0c152b" stroke="#fb7185" stroke-width="1.8"/>
+    <rect x="14" y="14" width="44" height="20" rx="5" fill="#e11d48" fill-opacity="0.2"/>
+    <text x="36" y="28" text-anchor="middle" fill="#fb7185" font-size="10" font-weight="700" class="mono">01</text>
+    <text x="168" y="28" fill="#64748b" font-size="10" class="mono">142ms</text>
+    <text x="14" y="56" fill="#f8fafc" font-size="14.5" font-weight="700" class="sans">Triage Agent</text>
+    <text x="14" y="77" fill="#94a3b8" font-size="11" class="sans">ChromaDB similarity filter</text>
+    <text x="14" y="94" fill="#94a3b8" font-size="11" class="sans">(99.7% SIEM noise cut)</text>
+    <text x="14" y="114" fill="#fb7185" font-size="9.8" font-weight="600" class="mono">MITRE T1078 / T1021</text>
+  </g>
+
+  <!-- Agent 02 -->
+  <g transform="translate(266, 52)">
+    <rect class="stage-2" x="0" y="0" width="222" height="128" rx="12" fill="#0c152b" stroke="#38bdf8" stroke-width="1.8"/>
+    <rect x="14" y="14" width="44" height="20" rx="5" fill="#38bdf8" fill-opacity="0.18"/>
+    <text x="36" y="28" text-anchor="middle" fill="#38bdf8" font-size="10" font-weight="700" class="mono">02</text>
+    <text x="168" y="28" fill="#64748b" font-size="10" class="mono">310ms</text>
+    <text x="14" y="56" fill="#f8fafc" font-size="14.5" font-weight="700" class="sans">Threat Intel Agent</text>
+    <text x="14" y="77" fill="#94a3b8" font-size="11" class="sans">Parallel IOC enrichment</text>
+    <text x="14" y="94" fill="#94a3b8" font-size="11" class="sans">VirusTotal &amp; AbuseIPDB</text>
+    <text x="14" y="114" fill="#38bdf8" font-size="9.8" font-weight="600" class="mono">58/72 C2 CONFIRMED</text>
+  </g>
+
+  <!-- Agent 03 -->
+  <g transform="translate(506, 52)">
+    <rect class="stage-3" x="0" y="0" width="222" height="128" rx="12" fill="#0c152b" stroke="#a855f7" stroke-width="1.8"/>
+    <rect x="14" y="14" width="44" height="20" rx="5" fill="#a855f7" fill-opacity="0.2"/>
+    <text x="36" y="28" text-anchor="middle" fill="#c084fc" font-size="10" font-weight="700" class="mono">03</text>
+    <text x="174" y="28" fill="#64748b" font-size="10" class="mono">89ms</text>
+    <text x="14" y="56" fill="#f8fafc" font-size="14.5" font-weight="700" class="sans">Neo4j Graph Agent</text>
+    <text x="14" y="77" fill="#94a3b8" font-size="11" class="sans">3-hop Cypher traversal</text>
+    <text x="14" y="94" fill="#94a3b8" font-size="11" class="sans">maps Tier-0 blast radius</text>
+    <text x="14" y="114" fill="#c084fc" font-size="9.8" font-weight="600" class="mono">CROWN-JEWEL GRAPH</text>
+  </g>
+
+  <!-- Agent 04 -->
+  <g transform="translate(746, 52)">
+    <rect class="stage-4" x="0" y="0" width="228" height="128" rx="12" fill="#0c152b" stroke="#10b981" stroke-width="1.8"/>
+    <rect x="14" y="14" width="44" height="20" rx="5" fill="#10b981" fill-opacity="0.2"/>
+    <text x="36" y="28" text-anchor="middle" fill="#34d399" font-size="10" font-weight="700" class="mono">04</text>
+    <text x="174" y="28" fill="#64748b" font-size="10" class="mono">195ms</text>
+    <text x="14" y="56" fill="#f8fafc" font-size="14.5" font-weight="700" class="sans">Remediation Agent</text>
+    <text x="14" y="77" fill="#94a3b8" font-size="11" class="sans">Isolates host, revokes TGT</text>
+    <text x="14" y="94" fill="#94a3b8" font-size="11" class="sans">&amp; streams WebSocket SOAR</text>
+    <text x="14" y="114" fill="#34d399" font-size="9.8" font-weight="600" class="mono">CONTAINMENT READY</text>
+  </g>
+</svg>
