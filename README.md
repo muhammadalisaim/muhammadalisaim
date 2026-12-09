@@ -253,15 +253,16 @@ I architect **multi-agent LangGraph AI SOC pipelines**, **EAR eye-liveness anti-
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### 📜 Official Certifications, Honors & Verified Vault (19 Credentials)
+### 📜 Official Certifications, Honors & Verified Vault (20 Credentials)
 
-> 🔍 **Inspect all 19 full-resolution certificates in the interactive Holographic Vault:** [**muhammadalisaim.github.io/portfolio-v2/#credentials ↗**](https://muhammadalisaim.github.io/portfolio-v2/#credentials)
+> 🔍 **Inspect all 20 full-resolution certificates in the interactive Holographic Vault:** [**muhammadalisaim.github.io/portfolio-v2/#credentials ↗**](https://muhammadalisaim.github.io/portfolio-v2/#credentials)
 
 | Category | Official Credential / Honor | Issuer | Verification / Credential ID |
 | :--- | :--- | :--- | :--- |
 | 🛡️ **Certification** | **Certified Cybersecurity Educator Professional (CCEP)** | Red Team Leaders | [Verify `ea13f8ff1f5ad2da` ↗](https://courses.redteamleaders.com/exam-completion/ea13f8ff1f5ad2da) |
 | 🌐 **Certification** | **Certified Network Security Fundamentals (CNSF)** | Red Team Leaders | [Verify `d82a940297e862ec` ↗](https://courses.redteamleaders.com/exam-completion/d82a940297e862ec) |
 | 🤖 **AI League** | **AMD AI League — Certificate of Completion (AMD ROCm & Llama)** | Lablab.ai · NativelyAI | `C5B462EC8EDBB4596B26F7B43B57D7AF9` |
+| 🌟 **Honor** | **Certificate of Appreciation — AI Team Innovation & Contributions** | CAIPSD · Directorate of IT, IUB | `Director IT & CAIPSD Manager` |
 | 🏆 **CTF Top-4** | **Hack The Box Cybersecurity CTF Challenge — Rank #4 / 80** | Hack The Box | [HTB `#1101018` (20/20) ↗](https://ctf.hackthebox.com/user/profile/1101018) |
 | 🏆 **CTF Top-5** | **MCTX's HTB Public Cybersecurity Challenge — Rank #5 / 105** | Hack The Box | [HTB `#1101018` (25/25) ↗](https://ctf.hackthebox.com/user/profile/1101018) |
 | 🚩 **CTF Top-13** | **SecFest'26 Capture The Flag — Rank #13 / 139** | Hack The Box | [HTB `#1101018` (23/26) ↗](https://ctf.hackthebox.com/user/profile/1101018) |

@@ -176,7 +176,7 @@
       <g transform="translate(552, 0)">
         <rect x="0" y="0" width="172" height="54" rx="10" fill="#0b1325" stroke="#1e293b" stroke-width="1.2"/>
         <line x1="12" y1="0" x2="80" y2="0" stroke="#a855f7" stroke-width="2"/>
-        <text x="14" y="23" fill="#f8fafc" font-size="16" font-weight="800" class="sans">19 Verified</text>
+        <text x="14" y="23" fill="#f8fafc" font-size="16" font-weight="800" class="sans">20 Verified</text>
         <text x="14" y="41" fill="#c084fc" font-size="10" font-weight="600" class="mono">OFFICIAL CREDENTIALS</text>
       </g>
     </g>
